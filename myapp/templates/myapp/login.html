@@ -1,0 +1,36 @@
+{% extends 'myapp\base.html' %}
+{% load static %}
+
+{% block title %}
+departments
+{% endblock %}
+
+{% block content %}
+
+<!-- Banner Start -->
+<div class="product-section">
+    <div class="container">
+        <h1>This is login Form</h1>
+        <form method="post">
+        {% csrf_token %}
+        
+        <div>
+            <label>Username:</label>
+            <input type="text" name="username" > 
+        </div>
+
+        <div>
+            <label>Password:</label>
+            <input type="password" name="userpass" > 
+        </div>
+
+        <button type="submit">Login</button>
+    </form>
+    </div>
+</div>
+<!-- Banner End -->
+
+
+<!-- Recent Blog End -->
+
+{% endblock %}

@@ -1,0 +1,336 @@
+h1,h2, h3, h4, h5,h6{
+	
+        font-family: "Roboto", sans-serif;
+    font-weight: 500px;
+    color: #000000;
+}
+
+.pre-header-section{
+	width:100%;
+}
+.header-icon{
+	display:flex;
+	list-style-type:none;
+}
+.header-icon li{
+	margin-right:10px;
+}
+.header-icon li a{
+	color: #777777;
+
+}
+ .header-icon a:hover{
+    color: #0056b3;
+ }
+
+
+.contact-info{
+	display:flex;
+	list-style-type:none;
+	justify-content:flex-end;
+}
+.contact-info li a{
+  margin-left:20px;
+  text-decoration:none;
+}
+/* header-section start */
+.header-section{
+	width:100%;
+	background:#f8f8f8;
+	border-top:1px solid rgba(221, 221, 221, 0.38);
+}
+.logo img{
+	width:100px;
+	margin-top:40px;
+}
+.menu-content .navbar-nav .nav-item{
+	margin-left:40px;
+}
+.menu-content .navbar-nav .nav-link{
+    font: 500 12px / 80px "Roboto", sans-serif;
+    text-transform: uppercase;
+    color: #000000;
+}
+.menu-content .navbar-nav .active{
+		color:#3face4;
+}
+.menu-content .navbar-nav .nav-link:hover{
+	color:#3face4;
+}
+/* header-section end */
+
+/* banner start*/
+.banner-section{
+	  width:100%;
+	  background-image:url('../images/home.webp');
+	  background-repeat:no-repeat;
+	  background-position:center;
+	  background-size:100% 100%;
+	  padding:100px 0px;
+}
+.banner-content{
+	width:50%;
+	color:white;	
+}
+.banner-content h1{
+	font-size: 48px;
+	max-width: 520px;
+	color:white;
+}
+.banner-content .banner-desc{
+    font-size: 14px;
+    line-height: 24px;
+    font-family: "Roboto", sans-serif;
+    font-weight: normal;
+    color: white;
+    padding: 20px 0px 40px;
+	    max-width: 498px;
+}
+.banner-btn a{
+	    position: relative;
+    display: inline-block;
+    background: #3face4;
+    padding: 0px 40px;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 48px;
+    border: 1px solid #3face4;
+    outline: none;
+    box-shadow: none 
+    text-align: center;
+    cursor: pointer;
+    transition: all 300ms linear 0s;
+    border-radius: 5px;
+    text-transform: capitalize;
+	text-decoration:none;
+}
+.banner-btn a:hover{
+    background: white;
+    color: #3face4;
+    border: 1px solid #3face4;
+
+}
+
+/* banner  end*/
+
+/* category area start*/
+.category-section{
+	width:100%;
+	 position: relative;
+    width: 100%;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+	text-align:center;
+     padding:120px;
+}
+.category-content h1{
+	
+	display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+ 
+ .categories_post .categories_details .border_line {
+    margin: 10px 0px;
+    background: #fff;
+    width: 100%;
+    height: 1px;
+ }
+ .categories_post .categories_details {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 18px;
+    background: rgba(34, 34, 34, 0.8);
+    color: #fff;
+    transition: all 0.3s linear;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ 
+ 
+ 
+
+	/* category area  end*/
+	/* About area start*/
+.About-section{
+     width:100%;
+	padding:50px 0px;
+	background:#f8f8f8;
+}		
+.about-box {
+    background: #f9f9ff;
+    padding: 80px 100px 21px;
+	
+}
+.about-img img{
+	width:100%;
+}
+.about-desc{
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.active{
+	padding:40px 15px;
+}
+
+.active-box {
+     background: #ffffff;
+    padding: 40px;
+	margin-top:40px;
+    margin-bottom: 30px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    transition: all 300ms linear 0s;
+}
+.active-box:hover {
+    box-shadow: 0 8px 21px #dddddd;
+    border: 1px solid transparent;
+}
+
+.active-box i {
+    font-size: 24px;
+    color: #3face4;
+}
+.active-box h3{
+	margin-top:10px;
+}
+
+
+.active-box p{
+	margin-bottom:0px;
+}
+
+	/* About area end*/
+	/* feedback area start*/
+.feedback-section{
+	width:100%;
+	background: #f9f9ff;
+	padding: 120px 0px;
+	text-align:center;
+   	
+}
+.feedback-desc {
+    max-width: 500px;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: -10px;
+	margin-right:200px;
+	font-weight:300px;
+}   
+
+	/* feedback area end*/
+/*offered-services-start*/
+.offered-section{
+	width:100%;
+	text-align:center;
+	margin-top:200px;
+
+
+}
+.single-service i{
+    font-size: 30px;
+    color: #3face4;
+	margin-top:70px;
+	
+}
+
+.single-service h1{
+	font-size:20px;
+	margin-top:20px;
+}
+/*offered-services-end*/
+/*Appoinment-area-start*/
+.appoinment-section{
+	width:100%;
+	background:#f9f9ff;
+	margin-top:90px;
+}
+.appointment-left h1 {
+    margin-bottom: 40px;
+	margin-top:120px;
+}
+
+
+.appointment-left p {
+    max-width: 400px;
+	
+}
+.time-list li {
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+
+
+}
+
+.col-lg-6 {
+       
+      flex: 0 0 50%;
+       max-width: 50%;
+}
+
+
+
+.form-control {
+    margin-bottom: 10px;
+    border-radius: 0px;
+    padding: 0.675rem 0.75rem;
+    font-size: 16px;
+    font-weight: 100;
+
+}
+.main-btn {
+    position: relative;
+    display: inline-block;
+    background: #3face4;
+    padding: 0px 40px;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 48px;
+    border: 1px solid #3face4;
+    outline: none !important;
+    box-shadow: none !important;
+    text-align: center;
+    cursor: pointer;
+    transition: all 300ms linear 0s;
+    border-radius:1px;
+    text-transform: capitalize;
+}
+.main-btn:hover {
+    background: transparent;
+    color: #3face4;
+    border: 1px solid #3face4;
+}
+/*Appoinment-area-end*/
+/*recent-blog-start*/
+.recent-blog-section{
+
+.section-title-wrap p {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
